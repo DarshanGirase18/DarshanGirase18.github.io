@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./style/bootstrap.css">
+    <link rel="stylesheet" href="./style/theme.css">
+    <link rel="icon" type="image/png" href="./assets/imgs/favicon-d.png">
+    <title>Darshan Girase | Java Full Stack Developer</title>
+  </head>
+  <body>
+    <canvas id="dustCanvas" class="w-100"></canvas>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-blur sticky-top">
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="#home">Darshan Girase</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about-us">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#get-in-touch">Contact</a>
+            </li>
+          </ul>
+          <a class="btn btn-outline-light theme-cta d-none d-sm-inline-flex"
+            href="./Darshan Motilalsing Girase - CV.pdf" target="_blank"
+            rel="noopener noreferrer">
+            View CV
+            <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="16"
+              height="16" fill="#ffffff" viewBox="0 0 256 256">
+              <path
+                d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="portfolio-hero">
+      <div class="container hero-shell">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="status-pill">Java Full Stack Developer</p>
+            <h1 class="hero-heading">Building practical web applications with Java, frontend fundamentals, and project-focused problem solving.</h1>
+            <p class="hero-subheading mt-4">
+              I am Darshan Motilalsing Girase, a BTech Computer Technology student with internship experience in Java full stack development, API integration, database work, and AI-based academic projects.
+            </p>
+            <p class="hero-availability mt-3">Open to internships, entry-level full stack roles, and practical software development opportunities.</p>
+            <div class="hero-actions mt-4">
+              <a class="btn btn-fill-primary" href="#portfolio">
+                Explore Projects
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
+                  width="16" height="16" fill="#121212" viewBox="0 0 256 256">
+                  <path
+                    d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+                </svg>
+              </a>
+              <a class="btn btn-outline-light theme-cta" href="#get-in-touch">
+                Contact Me
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
+                  width="16" height="16" fill="#ffffff" viewBox="0 0 256 256">
+                  <path
+                    d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+                </svg>
+              </a>
+            </div>
+            <div class="hero-metrics mt-5">
+              <div class="metric-pill">
+                <strong>2+</strong>
+                <span>projects featured</span>
+              </div>
+              <div class="metric-pill">
+                <strong>2</strong>
+                <span>industry roles</span>
+              </div>
+              <div class="metric-pill">
+                <strong>Java</strong>
+                <span>primary stack</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-panel">
+            <div class="resume-panel">
+              <div class="profile-portrait-wrap mb-4">
+                <div class="profile-portrait">
+                  <img src="./assets/imgs/profile-portrait.jpeg"
+                    alt="Portrait of Darshan Girase">
+                </div>
+              </div>
+              <p class="panel-label">Quick Snapshot</p>
+              <div class="info-stack">
+                <div class="info-row">
+                  <span class="info-key">Location</span>
+                  <span class="info-value">Dondaicha, Dhule</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Email</span>
+                  <a class="info-value" href="mailto:darshangirase1203@gmail.com">darshangirase1203@gmail.com</a>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Phone</span>
+                  <a class="info-value" href="tel:+919325294192">+91 9325294192</a>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Focus</span>
+                  <span class="info-value">Java Full Stack</span>
+                </div>
+              </div>
+              <div class="chip-row mt-4">
+                <span class="skill-chip">Core Java</span>
+                <span class="skill-chip">Advanced Java</span>
+                <span class="skill-chip">HTML</span>
+                <span class="skill-chip">CSS</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">API Integration</span>
+              </div>
+              <div class="panel-note mt-4">
+                <span class="panel-note-label">Current Track</span>
+                <p>Focused on turning academic and internship experience into strong production-ready full stack work.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </header>
+
+    <section id="about-us" class="w-100">
+      <div class="container py-5">
+        <div class="section-heading text-center">
+          <p class="mb-3">Profile</p>
+          <h3>Resume-driven portfolio for a developer growing through internships, real projects, and consistent technical practice.</h3>
+        </div>
+        <div class="row align-items-center g-4 py-5 my-3">
+          <div class="col-lg-6">
+            <div class="about-visual-card">
+              <img class="img-fluid rounded-4" src="./assets/imgs/about-us.png"
+                alt="Developer workspace illustration">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="content-card">
+              <p class="paragraph-quote mb-4">I enjoy building useful applications that connect frontend interfaces, Java-based backend logic, and database-driven features.</p>
+              <p class="mb-3">
+                My recent experience includes a Java Full Stack Developer internship at Boraste Technologies, where I worked with Core Java, Advanced Java, HTML, CSS, JavaScript, backend frameworks, database management, API integration, and real-time project implementation.
+              </p>
+              <p class="mb-3">
+                Earlier, I worked with Infotech Incorporate and gained hands-on exposure to Xamarin Forms while developing a farmer-focused application.
+              </p>
+              <p>
+                Alongside internships, I have also worked on AI-oriented projects such as phishing URL detection and crop suggestion with disease detection, which reflect my interest in practical and problem-focused software development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="counter-section" class="bg-theme-dark">
+      <div class="container py-5">
+        <div class="row g-4">
+          <div class="col-sm-6 col-xl-3">
+            <div class="stat-card text-center">
+              <h2 class="counter" data-target="2" data-label="+">0</h2>
+              <p>Professional Roles</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <div class="stat-card text-center">
+              <h2 class="counter" data-target="2" data-label="+">0</h2>
+              <p>Highlighted Projects</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <div class="stat-card text-center">
+              <h2 class="counter" data-target="9" data-label="+">0</h2>
+              <p>Core Skills</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-3">
+            <div class="stat-card text-center">
+              <h2 class="counter" data-target="3" data-label="">0</h2>
+              <p>Education Milestones</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="py-5">
+      <div class="container py-5">
+        <div class="section-heading text-center">
+          <p class="mb-3">Experience</p>
+          <h3>Hands-on development exposure across Java full stack work and farmer-focused mobile application building.</h3>
+        </div>
+        <div class="row g-4 py-4 my-3">
+          <div class="col-lg-6">
+            <article class="timeline-card h-100">
+              <p class="eyebrow">Jan 2026 - Mar 2026</p>
+              <h4>Boraste Technologies</h4>
+              <p class="role-title mt-2">Java Full Stack Developer Intern</p>
+              <ul class="detail-list mt-4">
+                <li>Worked on full stack application development with Java and web technologies.</li>
+                <li>Built experience in Core Java, Advanced Java, HTML, CSS, JavaScript, backend frameworks, database management, and API integration.</li>
+                <li>Completed internship training with emphasis on professional discipline, project workflow, and implementation practice.</li>
+                <li>Received an internship completion certificate for successful performance.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="timeline-card h-100">
+              <p class="eyebrow">Jun 2023 - Aug 2023</p>
+              <h4>Infotech Incorporate</h4>
+              <p class="role-title mt-2">Full Stack Developer</p>
+              <ul class="detail-list mt-4">
+                <li>Gained hands-on knowledge of Xamarin Forms in a practical development setting.</li>
+                <li>Contributed to a farmer application focused on real-world usability.</li>
+                <li>Strengthened problem solving through end-to-end feature development exposure.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="py-5">
+      <div class="container py-5">
+        <div class="section-heading text-center">
+          <p class="mb-3">Projects</p>
+          <h3>Academic and practical projects that combine software engineering with AI-assisted problem solving.</h3>
+        </div>
+        <div class="row g-4 py-4 my-3">
+          <div class="col-lg-6">
+            <article class="project-card h-100">
+              <div class="project-visual project-visual-farm mb-4"></div>
+              <p class="eyebrow">Project 01</p>
+              <h4>Krushistan</h4>
+              <p class="role-title mt-2">A smart farming platform that helps farmers make better decisions with digital support.</p>
+              <p class="mt-2">
+                Krushistan is an agriculture-based web platform that gives farmers crop guidance, weather updates, farming tips, and useful digital support in one place.
+              </p>
+              <div class="chip-row mt-3">
+                <span class="skill-chip">HTML</span>
+                <span class="skill-chip">CSS</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">Java</span>
+                <span class="skill-chip">MySQL</span>
+                <span class="skill-chip">Agritech</span>
+              </div>
+              <button class="btn btn-outline-light theme-cta mt-4 project-toggle"
+                type="button" data-bs-toggle="collapse"
+                data-bs-target="#krushistanDetails" aria-expanded="false"
+                aria-controls="krushistanDetails"
+                data-open-label="Know More About This Project"
+                data-close-label="Hide Project Details">
+                <span class="project-toggle-text">Know More About This Project</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
+                  width="16" height="16" fill="#ffffff" viewBox="0 0 256 256">
+                  <path
+                    d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+                </svg>
+              </button>
+              <div class="collapse project-detail mt-4" id="krushistanDetails">
+                <p class="panel-label">What The Project Does</p>
+                <p class="mt-2">
+                  Krushistan is an agriculture-based web platform made to support farmers in daily farming work. It provides crop-related information, farming guidance, weather updates, and modern farming techniques in one place. The system helps users understand what steps to take for better crop planning and field management. It is designed to make farming information easier to access through a simple digital platform.
+                </p>
+                <p class="mt-4 panel-label">Problem It Solves</p>
+                <p class="mt-2">
+                  Many farmers do not get the right farming information at the right time. They may face problems in choosing crops, understanding weather conditions, or using modern farming methods. Krushistan solves this problem by giving useful and practical farming guidance in a simple web platform. It helps farmers make better decisions and reduce confusion.
+                </p>
+                <p class="mt-4 panel-label">Key Features</p>
+                <ul class="detail-list mt-3">
+                  <li>Crop information and basic farming guidance.</li>
+                  <li>Weather updates for better planning.</li>
+                  <li>Suggestions for modern farming techniques.</li>
+                  <li>Simple and user-friendly web interface.</li>
+                  <li>Central place for farming-related knowledge.</li>
+                  <li>Support for smarter decision-making using digital tools.</li>
+                </ul>
+                <p class="mt-4 panel-label">Technologies Used</p>
+                <div class="chip-row mt-3">
+                  <span class="skill-chip">HTML</span>
+                  <span class="skill-chip">CSS</span>
+                  <span class="skill-chip">JavaScript</span>
+                  <span class="skill-chip">Java</span>
+                  <span class="skill-chip">MySQL</span>
+                  <span class="skill-chip">Real-Time Data</span>
+                  <span class="skill-chip">VS Code</span>
+                  <span class="skill-chip">Git</span>
+                </div>
+                <p class="mt-4 panel-label">My Role</p>
+                <p class="mt-2">
+                  I developed the project as a full stack web application. I worked on planning the structure, designing the interface, and building the main features of the platform. I handled coding for both the frontend and backend parts and connected the system with the database. I also worked on problem-solving during development to make the platform simple, useful, and practical for farmers.
+                </p>
+                <p class="mt-4 panel-label">Challenges Faced</p>
+                <ul class="detail-list mt-3">
+                  <li>Organizing farming information in a simple and clear way.</li>
+                  <li>Making the platform useful for real farming needs.</li>
+                  <li>Managing data flow between frontend, backend, and database.</li>
+                </ul>
+                <p class="mt-4 panel-label">Outcome / Result</p>
+                <p class="mt-2">
+                  This project helped me understand how technology can be used in agriculture to solve real-world problems. It improved my skills in full stack development, database handling, and practical project design. Krushistan also showed how digital tools can support farmers in making better farming decisions.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="project-card h-100">
+              <div class="project-visual project-visual-cyber mb-4"></div>
+              <p class="eyebrow">Project 02</p>
+              <h4>AI-Based Phishing Detection System</h4>
+              <p class="role-title mt-2">A smart security system that detects phishing threats and helps users stay safe online.</p>
+              <p class="mt-2">
+                This project is a cybersecurity system that checks suspicious links, websites, or emails using AI-based analysis to warn users before they get trapped by phishing attacks.
+              </p>
+              <div class="chip-row mt-3">
+                <span class="skill-chip">HTML</span>
+                <span class="skill-chip">CSS</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">Machine Learning</span>
+                <span class="skill-chip">Cybersecurity</span>
+              </div>
+              <button class="btn btn-outline-light theme-cta mt-4 project-toggle"
+                type="button" data-bs-toggle="collapse"
+                data-bs-target="#phishingDetails" aria-expanded="false"
+                aria-controls="phishingDetails"
+                data-open-label="Know More About This Project"
+                data-close-label="Hide Project Details">
+                <span class="project-toggle-text">Know More About This Project</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
+                  width="16" height="16" fill="#ffffff" viewBox="0 0 256 256">
+                  <path
+                    d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+                </svg>
+              </button>
+              <div class="collapse project-detail mt-4" id="phishingDetails">
+                <p class="panel-label">What The Project Does</p>
+                <p class="mt-2">
+                  This project is a cybersecurity-based system that detects phishing websites or suspicious email links. It checks different features such as URL patterns, unusual link structures, and other suspicious signs. The system uses AI or machine learning methods to identify whether a link or website may be phishing. Its goal is to alert users before they interact with unsafe content.
+                </p>
+                <p class="mt-4 panel-label">Problem It Solves</p>
+                <p class="mt-2">
+                  Phishing attacks are a common online threat that can steal passwords, bank details, and personal information. Many users cannot easily identify fake websites or harmful links. This project solves that problem by automatically analyzing suspicious content and giving a warning. It helps users stay protected from fraud and cyber attacks.
+                </p>
+                <p class="mt-4 panel-label">Key Features</p>
+                <ul class="detail-list mt-3">
+                  <li>Detection of phishing websites or suspicious links.</li>
+                  <li>URL analysis based on different patterns.</li>
+                  <li>AI/ML-based prediction for threat identification.</li>
+                  <li>User safety alerts for suspicious results.</li>
+                  <li>Fast checking process for links or website data.</li>
+                  <li>Practical use in cybersecurity awareness and protection.</li>
+                </ul>
+                <p class="mt-4 panel-label">Technologies Used</p>
+                <div class="chip-row mt-3">
+                  <span class="skill-chip">HTML</span>
+                  <span class="skill-chip">CSS</span>
+                  <span class="skill-chip">JavaScript</span>
+                  <span class="skill-chip">Python</span>
+                  <span class="skill-chip">Java</span>
+                  <span class="skill-chip">Machine Learning</span>
+                  <span class="skill-chip">MySQL</span>
+                  <span class="skill-chip">Jupyter Notebook</span>
+                  <span class="skill-chip">Git</span>
+                </div>
+                <p class="mt-4 panel-label">My Role</p>
+                <p class="mt-2">
+                  I worked on developing the project from idea to implementation. I helped design the project flow, prepared the logic for phishing detection, and worked on integrating AI/ML concepts into the system. I also handled coding, testing, and improving the accuracy of the detection process. My role included solving technical issues and making the system more practical for real use.
+                </p>
+                <p class="mt-4 panel-label">Challenges Faced</p>
+                <ul class="detail-list mt-3">
+                  <li>Finding useful phishing indicators for accurate detection.</li>
+                  <li>Improving model performance and reducing wrong predictions.</li>
+                  <li>Connecting AI logic with the main application flow.</li>
+                </ul>
+                <p class="mt-4 panel-label">Outcome / Result</p>
+                <p class="mt-2">
+                  This project improved my understanding of cybersecurity and AI-based problem solving. It helped me learn how machine learning can be used in real security applications. The system is useful as a practical project for showing how technology can protect users from online fraud and phishing attacks.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="project-card h-100">
+              <div class="project-visual project-visual-hand mb-4"></div>
+              <p class="eyebrow">Project 03</p>
+              <h4>Hand Tracking System</h4>
+              <p class="role-title mt-2">A real-time computer vision system that tracks hand movements and supports touchless interaction.</p>
+              <p class="mt-2">
+                This project uses webcam input to detect hands, track finger movement, and recognize gestures for simple gesture-based control.
+              </p>
+              <div class="chip-row mt-3">
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">OpenCV</span>
+                <span class="skill-chip">MediaPipe</span>
+                <span class="skill-chip">Computer Vision</span>
+                <span class="skill-chip">Gesture Recognition</span>
+                <span class="skill-chip">Real-Time Tracking</span>
+              </div>
+              <button class="btn btn-outline-light theme-cta mt-4 project-toggle"
+                type="button" data-bs-toggle="collapse"
+                data-bs-target="#handTrackingDetails" aria-expanded="false"
+                aria-controls="handTrackingDetails"
+                data-open-label="Know More About This Project"
+                data-close-label="Hide Project Details">
+                <span class="project-toggle-text">Know More About This Project</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
+                  width="16" height="16" fill="#ffffff" viewBox="0 0 256 256">
+                  <path
+                    d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+                </svg>
+              </button>
+              <div class="collapse project-detail mt-4" id="handTrackingDetails">
+                <p class="panel-label">What The Project Does</p>
+                <p class="mt-2">
+                  This project is a computer vision-based system that detects and tracks hand movements in real time using webcam input. It identifies hand positions, finger movements, and basic gestures with the help of image processing and tracking methods. The system can be used to understand how a user moves their hand without touching any device. It is designed to support simple gesture-based interaction through a live camera feed.
+                </p>
+                <p class="mt-4 panel-label">Problem It Solves</p>
+                <p class="mt-2">
+                  Many digital systems still depend only on keyboard, mouse, or touch input. In some situations, touchless interaction is more useful, safe, or convenient. This project solves that problem by allowing hand gestures to be detected and tracked through a webcam. It helps create a more natural way for users to interact with systems.
+                </p>
+                <p class="mt-4 panel-label">Key Features</p>
+                <ul class="detail-list mt-3">
+                  <li>Real-time hand detection through webcam input.</li>
+                  <li>Tracking of finger positions and hand movement.</li>
+                  <li>Recognition of simple gestures for interaction.</li>
+                  <li>Touchless control support for practical use cases.</li>
+                  <li>Fast processing for smooth live performance.</li>
+                  <li>Useful base project for gesture control applications.</li>
+                </ul>
+                <p class="mt-4 panel-label">Technologies Used</p>
+                <div class="chip-row mt-3">
+                  <span class="skill-chip">Python</span>
+                  <span class="skill-chip">OpenCV</span>
+                  <span class="skill-chip">MediaPipe</span>
+                  <span class="skill-chip">Computer Vision</span>
+                  <span class="skill-chip">Webcam Integration</span>
+                  <span class="skill-chip">Image Processing</span>
+                  <span class="skill-chip">VS Code</span>
+                  <span class="skill-chip">Git</span>
+                </div>
+                <p class="mt-4 panel-label">My Role</p>
+                <p class="mt-2">
+                  I developed the project by building the hand detection and tracking flow, connecting webcam input, and testing the gesture recognition process. I worked on the main logic for identifying hand landmarks and improving how the system responded in real time. I also handled testing and fine-tuning to make the output more stable and practical for interaction-based use.
+                </p>
+                <p class="mt-4 panel-label">Challenges Faced</p>
+                <ul class="detail-list mt-3">
+                  <li>Maintaining accurate hand tracking during fast movement.</li>
+                  <li>Handling different lighting conditions and camera angles.</li>
+                  <li>Improving gesture recognition for smoother real-time results.</li>
+                </ul>
+                <p class="mt-4 panel-label">Outcome / Result</p>
+                <p class="mt-2">
+                  This project improved my understanding of computer vision, real-time tracking, and gesture-based system design. It helped me learn how webcam-based input can be used for touchless interaction. The result is a practical project that shows how hand gestures can be turned into meaningful digital control.
+                </p>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="project-card h-100">
+              <div class="project-visual project-visual-jarvis mb-4"></div>
+              <p class="eyebrow">Project 04</p>
+              <h4>Personal AI Assistant (Jarvis)</h4>
+              <p class="role-title mt-2">A voice-based virtual assistant that helps users perform tasks, get answers, and automate routine actions.</p>
+              <p class="mt-2">
+                This project is an AI-powered personal assistant that takes voice commands, responds to questions, opens applications, and supports basic automation.
+              </p>
+              <div class="chip-row mt-3">
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">Speech Recognition</span>
+                <span class="skill-chip">AI / NLP</span>
+                <span class="skill-chip">Automation</span>
+                <span class="skill-chip">Voice Commands</span>
+                <span class="skill-chip">Virtual Assistant</span>
+              </div>
+              <button class="btn btn-outline-light theme-cta mt-4 project-toggle"
+                type="button" data-bs-toggle="collapse"
+                data-bs-target="#jarvisDetails" aria-expanded="false"
+                aria-controls="jarvisDetails"
+                data-open-label="Know More About This Project"
+                data-close-label="Hide Project Details">
+                <span class="project-toggle-text">Know More About This Project</span>
+                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
+                  width="16" height="16" fill="#ffffff" viewBox="0 0 256 256">
+                  <path
+                    d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+                </svg>
+              </button>
+              <div class="collapse project-detail mt-4" id="jarvisDetails">
+                <p class="panel-label">What The Project Does</p>
+                <p class="mt-2">
+                  This project is an AI-powered virtual assistant inspired by Jarvis-style smart assistants. It listens to voice commands, answers basic questions, opens applications, and performs selected automated tasks. The system combines speech recognition with simple AI/NLP concepts to understand user input and respond accordingly. It is designed to make routine computer interaction faster and more convenient.
+                </p>
+                <p class="mt-4 panel-label">Problem It Solves</p>
+                <p class="mt-2">
+                  Repeated tasks such as opening applications, searching for information, or giving simple commands can take extra time when done manually. Many users also prefer a more natural way to interact with a system. This project solves that problem by allowing voice-based control and automation through a personal assistant. It helps improve convenience, speed, and user interaction.
+                </p>
+                <p class="mt-4 panel-label">Key Features</p>
+                <ul class="detail-list mt-3">
+                  <li>Voice command input for hands-free interaction.</li>
+                  <li>Answers to simple user questions and requests.</li>
+                  <li>Ability to open applications through spoken commands.</li>
+                  <li>Support for basic task automation.</li>
+                  <li>Use of speech recognition and AI/NLP concepts.</li>
+                  <li>Inspired by real smart assistant experiences.</li>
+                </ul>
+                <p class="mt-4 panel-label">Technologies Used</p>
+                <div class="chip-row mt-3">
+                  <span class="skill-chip">Python</span>
+                  <span class="skill-chip">Speech Recognition</span>
+                  <span class="skill-chip">AI / NLP</span>
+                  <span class="skill-chip">Automation Libraries</span>
+                  <span class="skill-chip">Voice Processing</span>
+                  <span class="skill-chip">System Commands</span>
+                  <span class="skill-chip">VS Code</span>
+                  <span class="skill-chip">Git</span>
+                </div>
+                <p class="mt-4 panel-label">My Role</p>
+                <p class="mt-2">
+                  I developed the assistant by working on voice input handling, command processing, and task execution flow. I designed the logic for recognizing user instructions and connecting them with useful actions such as opening applications and answering simple requests. I also tested the assistant and improved how it responded so that it felt more practical and user-friendly.
+                </p>
+                <p class="mt-4 panel-label">Challenges Faced</p>
+                <ul class="detail-list mt-3">
+                  <li>Improving voice recognition for different speaking styles.</li>
+                  <li>Connecting spoken commands with reliable task execution.</li>
+                  <li>Managing response accuracy for practical day-to-day use.</li>
+                </ul>
+                <p class="mt-4 panel-label">Outcome / Result</p>
+                <p class="mt-2">
+                  This project improved my understanding of AI-based interaction, speech recognition, and automation concepts. It helped me learn how virtual assistants can be designed to support real user needs. The result is a useful project that demonstrates voice-based control and smart task handling in a simple and practical way.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="our-services" class="py-5">
+      <div class="container py-5">
+        <div class="section-heading text-center">
+          <p class="mb-3">Skills</p>
+          <h3>A focused stack built around Java, web development fundamentals, and real implementation work.</h3>
+        </div>
+        <div class="row g-4 py-4 my-3">
+          <div class="col-lg-7">
+            <div class="content-card h-100">
+              <div class="chip-row">
+                <span class="skill-chip">Core Java</span>
+                <span class="skill-chip">Advanced Java</span>
+                <span class="skill-chip">HTML</span>
+                <span class="skill-chip">CSS</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">Java Frameworks</span>
+                <span class="skill-chip">Backend Development</span>
+                <span class="skill-chip">Database Management</span>
+                <span class="skill-chip">API Integration</span>
+                <span class="skill-chip">Real-Time Project Implementation</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="content-card h-100">
+              <p class="panel-label">What I Bring</p>
+              <ul class="detail-list mt-3">
+                <li>Comfort working across frontend and backend responsibilities.</li>
+                <li>Exposure to mobile-oriented development through Xamarin Forms.</li>
+                <li>Interest in AI use cases that solve practical domain problems.</li>
+                <li>Learning mindset supported by ongoing BTech studies.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="py-5">
+      <div class="container py-5">
+        <div class="section-heading text-center">
+          <p class="mb-3">Education</p>
+          <h3>Academic progress from school to diploma to an ongoing BTech in Computer Technology.</h3>
+        </div>
+        <div class="row g-4 py-4 my-3">
+          <div class="col-lg-4">
+            <article class="education-card h-100">
+              <p class="eyebrow">Schooling</p>
+              <h4>Ahinsa International School</h4>
+              <p class="mt-3">SSC - 77%</p>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="education-card h-100">
+              <p class="eyebrow">Diploma</p>
+              <h4>Ahinsa Institute of Technology</h4>
+              <p class="mt-3">Diploma in Computer Technology - 84.11%</p>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="education-card h-100">
+              <p class="eyebrow">Aug 2024 - Present</p>
+              <h4>Ahinsa Institute of Technology</h4>
+              <p class="mt-3">BTech in Computer Technology - 7.43 CGPA</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="get-in-touch" class="py-5">
+      <div class="container py-5">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="contact-card h-100">
+              <div class="section-heading w-100 text-start">
+                <p class="mb-3">Get in Touch</p>
+                <h3>Available for internships, entry-level opportunities, and collaborative development work.</h3>
+              </div>
+              <div class="info-stack mt-4">
+                <div class="info-row">
+                  <span class="info-key">Email</span>
+                  <a class="info-value" href="mailto:darshangirase1203@gmail.com">darshangirase1203@gmail.com</a>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Phone</span>
+                  <a class="info-value" href="tel:+919325294192">+91 9325294192</a>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Address</span>
+                  <span class="info-value">Dondaicha, Tal. Shindkheda, Dist. Dhule</span>
+                </div>
+              </div>
+              <div class="hero-actions mt-4">
+                <a class="btn btn-fill-primary" href="./Darshan Motilalsing Girase - CV.pdf"
+                  target="_blank" rel="noopener noreferrer">
+                  Open Resume
+                  <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
+                    width="16" height="16" fill="#121212" viewBox="0 0 256 256">
+                    <path
+                      d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="contact-card h-100">
+              <p class="panel-label">Career Focus</p>
+              <ul class="detail-list mt-3">
+                <li>Java full stack development roles.</li>
+                <li>Backend and API integration work.</li>
+                <li>Projects that connect software engineering with AI use cases.</li>
+                <li>Teams that value learning, discipline, and practical implementation.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <footer class="portfolio-footer py-4">
+        <p>2026 Darshan Motilalsing Girase. Built as a personal portfolio website.</p>
+      </footer>
+    </div>
+
+    <script src="./script/bootstrap.bundle.min.js"></script>
+    <script src="./script/main.js"></script>
+    <script src="./script/dustAnimation.js"></script>
+  </body>
+</html>
